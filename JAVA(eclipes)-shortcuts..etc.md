@@ -1,6 +1,8 @@
 with Ojs
 
 1. code management
+
+***
 git(versioning) vs. svn(linear)
 
 2. importing git in eclipse
