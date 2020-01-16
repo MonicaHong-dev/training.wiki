@@ -1,0 +1,37 @@
+bq. jsp = java server page 
+
+bq. Word Search 
+Ctrl+K : down
+Ctrl+Shift+K : up
+
+bq. Source Search
+Ctrl+Shift+r  
+
+bq. Display dividend
+Ctrl+Shift+ '-' : horizontal
+Ctrl+Shirt+'['  : vertical
+
+bq. Copy line
+Ctrl+Alt+ up/down key
+
+bq. Move
+Alt + up/down key
+
+bq. Annotation mark
+Ctrl+Shift+c
+
+bq. Delete
+Ctrl+d : delete one line
+
+bq. Close window
+Ctrl+w
+
+bq. Window tap 
+Ctrl + left/right  key
+
+bq. Tap function
+Shift+Tap : left
+
+bq. Find file path
+click file name
+Alt+Enter
